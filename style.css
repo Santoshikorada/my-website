@@ -1,0 +1,124 @@
+body{
+    margin: 0;
+}
+
+.header{
+    height: 50px;
+    display: flex;
+    justify-content: space-between;
+     align-items: center;
+}
+
+ul{
+    display: flex;
+    list-style-type: none;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.icon_area{
+     display: flex;
+     margin-left: 10px;
+     align-items: center;
+     gap: 10px;
+
+}
+
+.icon{
+    width: 60px;
+    height: auto;
+}
+
+.icon_name{
+    font-weight: bolder;
+}
+
+.menu_area{
+    margin-right: 10px;
+}
+
+li{
+    padding: 5px;
+    border-radius: 2px;
+    transition: transform 0.5s,background-color 0.5s;
+}
+
+li:hover{
+    transform: scale(1.2);
+    background-color: aliceblue;
+    border-bottom: 2px solid black;
+    cursor: pointer;
+}
+
+.main_content{
+    background-image: url('main.jpeg');
+    height: 500px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+
+.services{
+    display: flex;
+    flex-wrap: wrap;
+    width: 70%;
+    margin-top: 20px;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.services_heading{
+    text-align: center;
+}
+
+.card1,.card2,.card3,.card4,.card5,.img1,.img2,.img3,.img4,.img5{
+    max-width: 200px;
+    border:1px solid black;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.about_us{
+    padding-top: 40px;
+    display: flex;
+    flex-wrap: wrap;
+    background-color: aliceblue;
+    justify-content: space-evenly;
+}
+
+.g1,.g2,.g3,.g4,.g5{
+    height: auto;
+    max-width: 700px;
+    cursor: pointer;
+    transition: transfrom 1s;
+}
+
+.g1:hover,.g2:hover,.g3:hover,.g4:hover,.g5:hover{
+    transform: scale(1.2);
+}
+
+.gallery_text{
+   
+   text-align: center;
+   font-size: 32px;
+   font-weight: bold;
+}
+
+.footer{
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.865);
+    color: white;
+    padding: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+
